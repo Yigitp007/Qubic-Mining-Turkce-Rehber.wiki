@@ -43,7 +43,7 @@ Sistem her token göstere bastığında yeni bir kod üretir. Kullandığınız 
 
 ## Madencilik Ödüllerin Hangi Hesaba Gideceğini Ayarlamak
 
-app.qubic.li üzerinden Poo l mining sekmesine gelin ve resimde gösterildiği gibi SETTINGS e tıklayın ve [cüzdan adresinizi](#Cüzdan-Oluşturmak)girin
+app.qubic.li üzerinden Poo l mining sekmesine gelin ve resimde gösterildiği gibi SETTINGS e tıklayın ve [cüzdan adresinizi](#Cüzdan-Oluşturmak) girin
 
 <img width="745" alt="Ekran Resmi 2024-04-08 02 51 58" src="https://github.com/Yigitp007/Qubic-Mining-Turkce-Rehber/assets/166264637/2c85cfdf-0345-424b-8024-7b96688df337">
 
