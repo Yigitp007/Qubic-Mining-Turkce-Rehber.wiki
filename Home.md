@@ -1,6 +1,5 @@
-# Qubic Madencilik Rehberi
-Bu rehberde qubic.li madencilik havuzu ve web cüzdanı kullanılacaktır. Dileyenler başka havuzları veya cüzdanları kullanabilir.
-Qubic.li Docker, Windows ve Linux üzerinde çalışır. Başlamak için aşağıdaki adımları takip edin.
+# Qubic Çok Sorulan Sorular Rehberi
+Bu rehberde çok sorulan soruları resimli bir şekilde nasıl yapılacakları açıklanmıştır.
 
 1. [Cüzdan Oluşturmak](#Cüzdan-Oluşturmak)
 2. [Madencilik için AccessToken Almak](#AccessToken-Almak)
